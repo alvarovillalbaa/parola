@@ -47,3 +47,5 @@ A personal, offline-capable language practice app. Scope: vocabulary and grammat
 - Run `git diff --check` and targeted syntax/import checks after changes.
 - Daily background reminders use an exported recurring calendar event. Browser notifications require permission and an open app; never imply background push is implemented.
 - Keep acceptance and deployment evidence under `docs/` and distinguish source checks, hosted HTTP checks, and browser checks.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
