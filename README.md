@@ -4,6 +4,28 @@
 > **Project family:** [Web & Creative Apps](https://github.com/alvarovillalbaa#web-and-creative-apps) · **Area:** Learning
 <!-- project-family:end -->
 
+**What comes after the question?** Recall a phrase, check a hint and reveal a model answer in one of four languages.
+
+[Interactive example](docs/launch/index.html) · [Watch 30 seconds](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Implementation notes](docs/architecture.md) · [Contribute](CONTRIBUTING.md) · [License](LICENSE)
+
+[![Parola offline example showing at the station](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+### Try the example
+
+Download [index.html](docs/launch/index.html) with **Download raw file** and open it locally. Select **At the station**, then set **Practice step** to **Hint**. A small hint gives you the article to think about. Save the example as JSON to inspect the inputs and result. The film shows this standalone example. No login, installation or API key is required.
+
+These five original practice cards illustrate active recall. Your answers and progress stay outside your Parola deck.
+
+### Get started
+
+From a source checkout with Python 3, serve the unmodified app on [localhost](http://127.0.0.1:8000/). The [hosted app](https://parola-eta.vercel.app) is also available.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1 --directory public
+```
+
+## Project reference
+
 A little language, every day. A personal app for learning vocabulary and grammatical structures through active recall.
 
 [Open Parola](https://parola-eta.vercel.app) · [Source on GitHub](https://github.com/alvarovillalbaa/parola)
